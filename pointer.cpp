@@ -223,9 +223,9 @@ void sapXep(int* a, int n, int x)
 	{
 		for (int j = i + 1; j < n; j++)
 		{
-			if (x == 1 && *(a + i) < *(a + j))
+			if (x == 1 && *(a + i) > *(a + j))
 				swap(*(a + i), *(a + j));
-			if (x == 2 && *(a + i) > *(a + j))
+			if (x == 2 && *(a + i) < *(a + j))
 				swap(*(a + i), *(a + j));
 		}
 	}
